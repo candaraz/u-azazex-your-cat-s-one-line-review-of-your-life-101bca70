@@ -4,9 +4,9 @@
 import os
 
 REVIEW = (
-    "Two stars: he tells his boss, mother and girlfriend 'I'm fine,' "
-    "then cries into my fur at 1 a.m.; my silence costs one tuna, "
-    "payable before breakfast."
+    "Three stars: at 2 a.m. he confessed the $4,000 'work course' was a "
+    "motorbike his girlfriend thinks is a tax bill; I kept his secret. "
+    "He stores the helmet in my box."
 )
 
 
